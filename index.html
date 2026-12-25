@@ -1,135 +1,78 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>饲养准则2 · 二创小站</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            background: #e8e8f8;
-            color: #333;
-            font-family: system-ui, -apple-system, sans-serif;
-            line-height: 1.7;
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 32px 20px;
-        }
-        header {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-        .nav {
-            margin:20px 0;
-        }
-        .nav a {
-            margin:0 8px;
-            color:#6b4b99;
-            text-decoration:none;
-        }
-        .nav a:hover {
-            text-decoration: underline;
-        }
-        section {
-            margin:36px 0;
-        }
-        h2 {
-            color:#543880;
-            margin-bottom:14px;
-        }
-        .rule-box {
-            background:#f4f2fc;
-            padding:18px 22px;
-            border-radius:12px;
-            margin:20px 0;
-        }
-        .ok{color:#208040; font-weight:500;}
-        .ban{color:#c03030; font-weight:500;}
-        .lock{color:#7040b0; font-weight:500;}
-        ul{
-            padding-left:22px;
-            margin:10px 0;
-        }
-        .footer-note{
-            text-align:center;
-            margin-top:50px;
-            color:#777;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>饲养准则2 · 渊理之外</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#12121c;color:#d8d8e8;font-family:system-ui,-apple-system,sans-serif;line-height:1.7;max-width:760px;margin:0 auto;padding:32px 18px}
+header{text-align:center;margin-bottom:36px}
+.badge{display:inline-block;border:1px solid #4a3f66;color:#b8a8d8;border-radius:999px;padding:4px 14px;font-size:13px;margin-bottom:14px}
+h1{font-size:32px;color:#e2d8f5;letter-spacing:2px}
+.sub{color:#9990b8;margin-top:8px}
+.nav{margin-top:20px}
+.nav a{color:#b8a8d8;text-decoration:none;margin:0 10px}
+.nav a:hover{color:#fff}
+section{margin:38px 0}
+h2{color:#c3b2e0;border-left:3px solid #7a66aa;padding-left:12px;margin-bottom:16px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-grid img{width:100%;border-radius:12px;display:block}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#1c1c2e;border:1px solid #383858;border-radius:12px;overflow:hidden}
+.card img{width:100%;display:block}
+.card p{padding:8px 10px;font-size:14px;color:#b8b0cc}
+.rule-box{background:#1c1c2e;border:1px solid #383858;border-radius:12px;padding:18px 22px}
+.ok{color:#62d088}.ban{color:#e26464}.lock{color:#aa88dd}
+ul{padding-left:22px;margin:8px 0}
+footer{text-align:center;color:#77708c;margin-top:50px;font-size:13px}
+@media(max-width:560px){.hero-grid,.gallery{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-    <header id="home">
-        <p>✨ 二创｜非官方 ✨</p>
-        <h1>饲养准则2</h1>
-        <p>🌙 渊理之外 · 在花海与深渊之间</p>
-        <p>🐰 🐱</p>
-        <p>☁️ 奶fufu的蓝白浅紫小花海，花瓣慢慢飘，月亮也软软的。这里收集大家的同人绘画、短片和二创插图～</p>
+<header id="home">
+  <span class="badge">二创 / 非官方 · 仅供同好交流</span>
+  <h1>饲养准则 2</h1>
+  <p class="sub">渊理之外 · 在花海与深渊之间</p>
+  <div class="nav">
+    <a href="#home">首页</a>
+    <a href="#gallery">画廊</a>
+    <a href="#about">关于</a>
+  </div>
+</header>
 
-        <div class="nav">
-            <a href="#home">🏠 首页</a>
-            <a href="#gallery">🌸 画廊坊</a>
-            <a href="#video">🎞️ 影像</a>
-            <a href="#music">🎶 音乐</a>
-        </div>
-    </header>
+<section>
+  <div class="hero-grid">
+    <img src="./images/hero1.jpg" alt="Q版花海野餐">
+    <img src="./images/hero2.jpg" alt="Q版圣诞窗边">
+  </div>
+</section>
 
+<section id="gallery">
+  <h2>画廊</h2>
+  <div class="gallery">
+    <div class="card"><img src="./images/h1.jpg" alt="暖冬窗边"><p>暖冬窗边</p></div>
+    <div class="card"><img src="./images/h2.jpg" alt="雪街与玫瑰"><p>雪街与玫瑰</p></div>
+    <div class="card"><img src="./images/h3.jpg" alt="灯下等雪"><p>灯下等雪</p></div>
+    <div class="card"><img src="./images/h4.jpg" alt="红月牵线"><p>红月牵线</p></div>
+    <div class="card"><img src="./images/h5.jpg" alt="月下旧约"><p>月下旧约</p></div>
+    <div class="card"><img src="./images/h6.jpg" alt="红妆"><p>红妆</p></div>
+  </div>
+</section>
 
-    <section>
-        <h2>📌 二创规矩</h2>
-        <div class="rule-box">
-            <p class="ok">✅ 欢迎二创</p>
-            <p>同人绘画、短片、二创插图都可以，画廊坊和影像板块会收纳大家的投稿。</p>
-            <br>
-            <p class="ban">🚫 禁止商用</p>
-            <p>仅用于同人分享与交流，请勿售卖、印刷或用于任何商业用途。</p>
-            <br>
-            <p class="lock">🔒 设定不改</p>
-            <p>不要改动核心人物设定，保持原本的样子，让大家都能认出她们。</p>
-        </div>
-        <p style="text-align:center;">愿你在花海里迷路，亦能寻得归途 💐</p>
-    </section>
+<section id="about">
+  <h2>二创约定</h2>
+  <div class="rule-box">
+    <p class="ok">可做同人绘画、插图、短片等非盈利二创</p>
+    <p class="ban">禁止商用</p>
+    <p class="lock">禁止篡改核心人物设定</p>
+    <ul>
+      <li>发布请标注「二创/非官方」并注明剧名</li>
+      <li>授权不转借，尊重原作与同好</li>
+    </ul>
+  </div>
+</section>
 
-
-    <section id="gallery">
-        <h2>🎨 画廊坊</h2>
-        <ul>
-            <li>🌙 月下低语</li>
-            <li>🐰 花海打盹</li>
-            <li>🌊 潮声里的人</li>
-            <li>🐱 偷看星星</li>
-            <li>🌫️ 雾中回望</li>
-            <li>💐 归途花束</li>
-        </ul>
-        <p><em>（这里后续可以插入投稿图片）</em></p>
-    </section>
-
-
-    <section id="video">
-        <h2>🎞️ 影像 · 动画短片</h2>
-        <ul>
-            <li>🌸 <em>0:42</em> 花海初遇 0:00 / 0:42</li>
-            <li>🌙 <em>1:05</em> 月下低语 0:00 / 1:05</li>
-            <li>🌊 <em>1:28</em> 深渊回声 0:00 / 1:28</li>
-        </ul>
-        <p><em>（后续嵌入视频链接/播放器）</em></p>
-    </section>
-
-
-    <section id="music">
-        <h2>🎶 音乐</h2>
-        <ul>
-            <li>🌙 月亮纱</li>
-        </ul>
-        <p><em>（后续添加音频播放）</em></p>
-    </section>
-
-
-    <div class="footer-note">
-        ✦ 🌸 ✦ 🌸 ✦ 🌸 ✦ 🌸 ✦ 🌸
-    </div>
+<footer>✦ 坠入幽深，亦可寻见微光 ✦</footer>
 </body>
 </html>
